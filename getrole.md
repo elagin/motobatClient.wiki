@@ -6,29 +6,6 @@
 Отсутствуют
 
 ### Возвращаемые значения
-{
+{"RESULT":{"role":**String**}}
 
-"RESULT":
-
- {
-
- "role":String - роль
-
- } 
-
-}
-
-
-{
-
-"ERROR":
-
- {
-
- "text":"NO USER",
-
- "object":String - ID пользователя
-
- }
-
-}
+{"ERROR":{"text":"NO USER","object":**String**}}
