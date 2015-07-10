@@ -8,3 +8,7 @@
 ### Ошибки
 * **PREREQUISITES**
 * **NO USER**
+
+### Примеры ответов
+{"ERROR":{"text":"NO USER","object":"rjhd"}}
+{"RESULT":{"role":"standart"}}
