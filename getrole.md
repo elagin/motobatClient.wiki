@@ -6,4 +6,17 @@
 Отсутствуют
 
 ### Возвращаемые значения
-* **role** - роль что-то из области "readonly", "standart"
+{
+"RESULT":
+ {
+ "role":String - роль
+ } 
+}
+
+{
+"ERROR":
+ {
+ "text":"NO USER",
+ "object":String - ID пользователя
+ }
+}
