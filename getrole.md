@@ -7,16 +7,28 @@
 
 ### Возвращаемые значения
 {
+
 "RESULT":
+
  {
+
  "role":String - роль
+
  } 
+
 }
 
+
 {
+
 "ERROR":
+
  {
+
  "text":"NO USER",
+
  "object":String - ID пользователя
+
  }
+
 }
