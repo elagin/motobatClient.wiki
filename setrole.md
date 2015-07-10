@@ -4,7 +4,7 @@
 * **role** - роль
 
 ### Положительный ответ
-{"RESULT":{"role":**String**}}
+* **response** = "**ok**"
 
 ### Ошибки
 * **PREREQUISITES**
