@@ -1,7 +1,7 @@
 Welcome to the motobatClient wiki!
 
 #API
-* [**getrole** - Запрос роли пользователя](https://github.com/elagin/motobatClient/wiki/getrole)
+* [На серверной части](https://github.com/rjhdby/MotoTimes.motobat.server/wiki)
 
 #VK API
 
