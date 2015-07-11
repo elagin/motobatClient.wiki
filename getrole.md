@@ -11,6 +11,6 @@
 * **PREREQUISITES**
 
 ### Примеры ответов
-{"ERROR":{"text":"NO USER","object":"rjhd"}}
+    {"ERROR":{"text":"NO USER","object":"rjhd"}}
 
-{"RESULT":{"role":"standart"}}
+    {"RESULT":{"role":"standart"}}
