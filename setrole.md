@@ -17,3 +17,4 @@
 * **PREREQUISITES**
 * **NO USER**
 * **ALREADY IN ROLE**
+* **NO SUCH ROLE**
