@@ -4,11 +4,11 @@
 * **role** - роль
 
 ### Допустимые значения **role**
-readonly
-standart
-moderator
-advanced
-administrator
+* readonly
+* standart
+* moderator
+* advanced
+* administrator
 
 ### Положительный ответ
 * **response** = "**ok**"
